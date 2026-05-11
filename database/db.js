@@ -9,7 +9,7 @@
 // -----------------------------------------------------------
 const usuarios = [
   {
-    whatsapp_number: "+93964041045", // 👈 PON TU NÚMERO AQUÍ
+    whatsapp_number: "+593964041045", // 👈 PON TU NÚMERO AQUÍ
     nombre: "Roberto Guaman",
     nivel: "back_office",           // Cambia a: back_office | regional | tienda
     empresa: "Conecta",
